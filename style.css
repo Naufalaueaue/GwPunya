@@ -1,0 +1,48 @@
+body {
+  font-family: Arial;
+  background: #f0f0f0;
+  text-align: center;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  margin: 80px auto;
+  width: 350px;
+  border-radius: 10px;
+}
+
+/* OPSI RAPI */
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.answers button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.answers button:hover {
+  background: #007bff;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+/* tombol ulangi */
+#restartBtn {
+  background: green;
+  color: white;
+}
